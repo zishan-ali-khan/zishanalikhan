@@ -3,16 +3,16 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14213D,100:1B998B&height=170&section=header&text=Zishan&fontSize=46&fontColor=ffffff" width="100%"/>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&pause=1200&color=1B998B&center=true&vCenter=true&width=520&lines=Data+Analyst;SQL+%7C+Python+%7C+Power+BI;Turning+data+into+decisions" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&pause=1200&color=1B998B&center=true&vCenter=true&width=520&lines=Data/Business+Analyst;SQL+%7C+Python+%7C+Power+BI;Turning+data+into+decisions" alt="Typing animation"/>
 </h3>
 
 ## 👋 About me
-I'm an independent data analyst who turns messy records into clear dashboards and decisions. I work with Excel, SQL, Python and Power BI, and I'm now growing into machine learning and AI-assisted analytics.
+I'm an independent data/business analyst who turns messy records into clear dashboards and decisions. I work with Excel, SQL, Python and Power BI, and I'm now growing into machine learning and AI-assisted analytics.
 
 - 🔭 Currently building: **FlatCare Tracker**, a repair and warranty deadline system
 - 🌱 Learning: Python for data science, scikit-learn, and machine learning basics
 - 💬 Ask me about: Excel automation, SQL queries, Power BI dashboards
-- 📫 Open to: data analyst roles
+- 📫 Open to: data analyst/business analyst roles
 
 ## 🛠️ Skills
 
